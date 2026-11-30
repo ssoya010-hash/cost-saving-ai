@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Aurora DB Profiling</title>
+<meta name="description" content="Self-serve guide: generate the Aurora 3 minor-upgrade query profiling report with the db-profiling AI skill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#home"><i aria-hidden="true"></i>Aurora DB Profiling</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#prereqs">Start</a><a href="#faq">FAQ</a><a href="#troubleshooting">Troubleshooting</a><a href="#glossary">Glossary</a><a href="#reference">Reference</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Search the guide  ( / )" aria-label="Search the guide" autocomplete="off">
+      <div id="results" hidden></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div id="overview"><noscript>This guide needs JavaScript. The same content is in docs/runbook.md.</noscript></div>
+  <footer>Source: db-profiling plugin RUNBOOK, PROJECT-SUMMARY and STRATEGY (Nov 2026). Open items are tracked in <code>docs/gap-analysis.md</code>. Edit content in <code>site/data/guide.js</code>.</footer>
+</main>
+<div id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal-panel">
+    <div class="modal-bar"><span class="eyebrow">Aurora DB Profiling</span><button type="button" class="modal-close" aria-label="Close and return to overview">✕ Close</button></div>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button">Close</button><div><img alt=""><p></p></div></div>
+<script src="data/guide.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
